@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="100dp"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:background="@color/Gray4">
+
+        <TextView
+            android:id="@+id/reason1"
+            android:padding="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="욕설 / 비하 / 혐오"
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/pretendard_medium"/>
+
+        <View
+            android:layout_width="wrap_content"
+            android:layout_height="1dp"
+            android:background="@color/Gray2"/>
+
+        <TextView
+            android:id="@+id/reason2"
+            android:padding="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="상업적 광고 / 도배"
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/pretendard_medium"/>
+
+        <View
+            android:layout_width="wrap_content"
+            android:layout_height="1dp"
+            android:background="@color/Gray2"/>
+
+        <TextView
+            android:id="@+id/reason3"
+            android:padding="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="음란물 / 불법촬영물"
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/pretendard_medium"/>
+
+        <View
+            android:layout_width="wrap_content"
+            android:layout_height="1dp"
+            android:background="@color/Gray2"/>
+
+        <TextView
+            android:id="@+id/reason4"
+            android:padding="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="사기 / 사칭"
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/pretendard_medium"/>
+
+        <View
+            android:layout_width="wrap_content"
+            android:layout_height="1dp"
+            android:background="@color/Gray2"/>
+
+        <TextView
+            android:id="@+id/reason5"
+            android:padding="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="부적절한 게시물"
+            android:textSize="12sp"
+            android:textColor="@color/black"
+            android:fontFamily="@font/pretendard_medium"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

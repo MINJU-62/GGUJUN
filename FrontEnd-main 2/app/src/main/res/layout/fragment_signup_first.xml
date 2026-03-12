@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:layout_marginTop="30dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:gravity="start"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/tv_signup_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/signup_name"
+            android:fontFamily="@font/pretendard_medium"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/et_signup_name"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/signup_name_hint"
+            android:paddingHorizontal="10dp"
+            android:paddingBottom="15dp"
+            android:fontFamily="@font/pretendard_medium"
+            android:textSize="14sp"
+            android:textColorHint="@color/Gray3"
+            android:backgroundTint="@color/Gray3"/>
+
+        <TextView
+            android:id="@+id/tv_signup_id"
+            android:layout_marginTop="30dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/signup_id"
+            android:fontFamily="@font/pretendard_medium"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/et_signup_id"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/signup_id_hint"
+            android:paddingHorizontal="10dp"
+            android:paddingBottom="15dp"
+            android:fontFamily="@font/pretendard_medium"
+            android:textSize="14sp"
+            android:textColorHint="@color/Gray3"
+            android:backgroundTint="@color/Gray3"/>
+
+        <TextView
+            android:id="@+id/tv_signup_password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:fontFamily="@font/pretendard_medium"
+            android:text="@string/signup_password"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/et_signup_password"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/signup_password_hint"
+            android:paddingHorizontal="10dp"
+            android:paddingBottom="15dp"
+            android:fontFamily="@font/pretendard_medium"
+            android:textSize="14sp"
+            android:textColorHint="@color/Gray3"
+            android:backgroundTint="@color/Gray3"/>
+
+        <TextView
+            android:id="@+id/tv_signup_password_rule"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/signup_password_rule"
+            android:textSize="12sp"
+            android:fontFamily="@font/pretendard_medium"
+            android:textColor="@color/Warning"
+            android:layout_gravity="end"/>
+
+        <TextView
+            android:id="@+id/tv_signup_password_confirm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/pretendard_medium"
+            android:text="@string/signup_password_confirm"
+            android:textSize="16sp" />
+
+        <EditText
+            android:id="@+id/et_signup_password_confirm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/sighup_password_confirm_hint"
+            android:paddingHorizontal="10dp"
+            android:paddingBottom="15dp"
+            android:fontFamily="@font/pretendard_medium"
+            android:textSize="14sp"
+            android:textColorHint="@color/Gray3"
+            android:backgroundTint="@color/Gray3"/>
+
+        <LinearLayout
+            android:id="@+id/ll_signup_error"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_gravity="end"
+            android:visibility="gone">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/signup_password_error"
+                android:textSize="12sp"
+                android:fontFamily="@font/pretendard_medium"
+                android:textColor="@color/Warning"/>
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_error"
+                android:paddingTop="2dp"
+                android:layout_marginHorizontal="2dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/ibtn_terms_of_use"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/btn_circle_unchecked"
+        android:backgroundTint="@color/transparent"
+        app:layout_constraintBottom_toTopOf="@id/btn_next"
+        app:layout_constraintStart_toStartOf="parent"
+        android:layout_marginStart="16dp"
+        android:layout_marginBottom="10dp"/>
+
+    <LinearLayout
+        android:id="@+id/ll_terms_of_use"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginStart="5dp"
+        app:layout_constraintTop_toTopOf="@id/ibtn_terms_of_use"
+        app:layout_constraintStart_toEndOf="@id/ibtn_terms_of_use"
+        app:layout_constraintBottom_toBottomOf="@id/ibtn_terms_of_use">
+
+        <TextView
+            android:id="@+id/tv_terms"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="이용약관 및 개인정보처리방침에 동의합니다."
+            android:textColor="@color/Gray2"
+            android:textSize="12sp"/>
+
+        <View
+            android:layout_width="225dp"
+            android:layout_height="1dp"
+            android:background="@color/Gray3"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btn_next"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginHorizontal="16dp"
+        android:backgroundTint="@color/Gray3"
+        android:text="@string/signup_next"
+        android:fontFamily="@font/pretendard_semibold"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="50dp"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingBottom="50dp"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:id="@+id/ll_study_yet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <TextView
+            android:layout_marginTop="50dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/study_sentence_title"
+            android:textAlignment="center"
+            android:fontFamily="@font/pretendard_bold"
+            android:textSize="30sp"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:layout_marginTop="50dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="난이도"
+            android:fontFamily="@font/pretendard_medium"
+            android:textColor="@color/black"
+            android:textSize="15sp"/>
+
+        <Spinner
+            android:gravity="center"
+            android:id="@+id/spinner_level"
+            android:layout_marginTop="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="55dp"
+            android:background="@drawable/btn_select" />
+
+    </LinearLayout>
+
+    <ImageButton
+        android:id="@+id/ibtn_sentence_study"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/btn_normal"
+        android:backgroundTint="@color/transparent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/study_word_goto"
+        android:fontFamily="@font/pretendard_semibold"
+        android:textSize="15sp"
+        android:textColor="@color/white"
+        android:paddingBottom="10dp"
+        app:layout_constraintTop_toTopOf="@id/ibtn_sentence_study"
+        app:layout_constraintBottom_toBottomOf="@id/ibtn_sentence_study"
+        app:layout_constraintStart_toStartOf="@id/ibtn_sentence_study"
+        app:layout_constraintEnd_toEndOf="@id/ibtn_sentence_study"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

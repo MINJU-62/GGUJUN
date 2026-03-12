@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- black&white -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Main -->
+    <color name="Primary_Green_1">#FF59C0A7</color>
+    <color name="Primary_Green_2">#FF2F9C95</color>
+    <color name="Primary_Green_3">#FF0E6A65</color>
+
+    <!--Gray-->
+    <color name="Gray1">#FF484848</color>
+    <color name="Gray2">#FF9A9A9A</color>
+    <color name="Gray3">#FFB9B9B9</color>
+    <color name="Gray4">#FFF0F0F0</color>
+
+    <!-- 경고문구 색상-->
+    <color name="Warning">#FFEB5757</color>
+
+</resources>

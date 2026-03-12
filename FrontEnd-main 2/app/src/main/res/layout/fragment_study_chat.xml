@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:paddingBottom="50dp"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:id="@+id/chat_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+        <LinearLayout
+            android:layout_width="380dp"
+            android:layout_height="match_parent"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/pretendard_bold"
+                android:text="@string/study_chat_choice"
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:layout_marginTop="20dp"/>
+
+<!--            <Button-->
+<!--                android:id="@+id/btn_saved_chat"-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:backgroundTint="#B9B9B9"-->
+<!--                android:text="저장된 대화"-->
+<!--                android:textSize="12sp"/>-->
+        </LinearLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageButton
+                android:id="@+id/ibtn_scenario_1"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:backgroundTint="@color/transparent"
+                android:src="@drawable/btn_scenario"
+                android:contentDescription="@string/desc_scenario_1"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/txt_scenario_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pretendard_bold"
+                android:paddingBottom="10dp"
+                android:text="@string/study_chat_scenario_1"
+                android:textColor="#4C4C4C"
+                android:textSize="18sp"
+                app:layout_constraintBottom_toBottomOf="@id/ibtn_scenario_1"
+                app:layout_constraintEnd_toEndOf="@id/ibtn_scenario_1"
+                app:layout_constraintHorizontal_bias="0.13"
+                app:layout_constraintStart_toStartOf="@id/ibtn_scenario_1"
+                app:layout_constraintTop_toTopOf="@id/ibtn_scenario_1"
+                app:layout_constraintVertical_bias="0.392" />
+
+            <TextView
+                android:id="@+id/txt_scenario_1_ex"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pretendard_semibold"
+                android:layout_marginTop="15dp"
+                android:paddingBottom="10dp"
+                android:text="@string/study_chat_scenario_1_ex"
+                android:textColor="#9B9B9B"
+                android:textSize="14sp"
+                app:layout_constraintBottom_toBottomOf="@id/ibtn_scenario_1"
+                app:layout_constraintEnd_toEndOf="@id/ibtn_scenario_1"
+                app:layout_constraintHorizontal_bias="0.28"
+                app:layout_constraintStart_toStartOf="@id/ibtn_scenario_1"
+                app:layout_constraintTop_toTopOf="@id/ibtn_scenario_1"
+                app:layout_constraintVertical_bias="0.651" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ImageButton
+                android:id="@+id/ibtn_scenario_2"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:src="@drawable/btn_scenario"
+                android:backgroundTint="@color/transparent"
+                android:contentDescription="@string/desc_scenario_2"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:id="@+id/txt_scenario_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pretendard_bold"
+                android:paddingBottom="10dp"
+                android:text="@string/study_chat_scenario_2"
+                android:textColor="#4C4C4C"
+                android:textSize="18sp"
+                app:layout_constraintBottom_toBottomOf="@id/ibtn_scenario_2"
+                app:layout_constraintEnd_toEndOf="@id/ibtn_scenario_2"
+                app:layout_constraintHorizontal_bias="0.13"
+                app:layout_constraintStart_toStartOf="@id/ibtn_scenario_2"
+                app:layout_constraintTop_toTopOf="@id/ibtn_scenario_2"
+                app:layout_constraintVertical_bias="0.392" />
+
+            <TextView
+                android:id="@+id/txt_scenario_2_ex"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pretendard_semibold"
+                android:layout_marginTop="15dp"
+                android:paddingBottom="10dp"
+                android:text="@string/study_chat_scenario_2_ex"
+                android:textColor="#9B9B9B"
+                android:textSize="14sp"
+                app:layout_constraintBottom_toBottomOf="@id/ibtn_scenario_2"
+                app:layout_constraintEnd_toEndOf="@id/ibtn_scenario_2"
+                app:layout_constraintHorizontal_bias="0.28"
+                app:layout_constraintStart_toStartOf="@id/ibtn_scenario_2"
+                app:layout_constraintTop_toTopOf="@id/ibtn_scenario_2"
+                app:layout_constraintVertical_bias="0.651"/>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <ImageButton
+                android:id="@+id/ibtn_scenario_add"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"
+                android:src="@drawable/btn_scenario"
+                android:backgroundTint="@color/transparent"
+                android:contentDescription="@string/desc_scenario_add"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:id="@+id/txt_scenario_add"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/pretendard_bold"
+                android:paddingBottom="10dp"
+                android:text="@string/study_chat_scenario_add"
+                android:textColor="#9B9B9B"
+                android:textSize="18sp"
+                app:layout_constraintBottom_toBottomOf="@id/ibtn_scenario_add"
+                app:layout_constraintEnd_toEndOf="@id/ibtn_scenario_add"
+                app:layout_constraintStart_toStartOf="@id/ibtn_scenario_add"
+                app:layout_constraintTop_toTopOf="@id/ibtn_scenario_add" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

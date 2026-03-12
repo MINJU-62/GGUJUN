@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:background="@color/white">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_marginTop="30dp"
+                android:id="@+id/tv_quiz_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:fontFamily="@font/pretendard_medium"
+                android:textColor="@color/Gray1"
+                android:textSize="18sp"
+                android:text="다음 예문과 의미가 같은 것을 고르세요."/>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_marginTop="50dp"
+                android:id="@+id/cv_quiz"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:layout_marginHorizontal="16dp"
+                android:backgroundTint="@color/white"
+                app:layout_constraintTop_toBottomOf="@id/tv_quiz_title">
+
+                <LinearLayout
+                    android:layout_width="300dp"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:gravity="center">
+
+                    <TextView
+                        android:gravity="center"
+                        android:id="@+id/tv_question"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/pretendard_medium"
+                        android:textSize="20sp"
+                        android:textColor="@color/Gray1"
+                        android:text="문제를 불러오는 중입니다."/>
+
+
+                </LinearLayout>
+
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <LinearLayout
+                android:id="@+id/ll_choices"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintTop_toBottomOf="@id/cv_quiz"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="@id/cv_quiz"
+                android:gravity="center"
+                android:layout_marginTop="50dp"
+                android:paddingHorizontal="16dp">
+
+                <TextView
+                    android:id="@+id/tv_choice_a"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="A. 저는 당신의 의견에 동의합니다."
+                    android:textSize="18sp"
+                    android:textColor="@color/Gray1"
+                    android:fontFamily="@font/pretendard_medium"
+                    android:gravity="center"/>
+
+                <TextView
+                    android:id="@+id/tv_choice_b"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="B. 저는 당신의 의견에 동의하지 않습니다."
+                    android:textSize="18sp"
+                    android:textColor="@color/Gray1"
+                    android:fontFamily="@font/pretendard_medium"
+                    android:layout_marginTop="30dp"/>
+
+                <TextView
+                    android:id="@+id/tv_choice_c"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="C. 저는 당신의 의견을 신뢰할 수 없습니다."
+                    android:textSize="18sp"
+                    android:textColor="@color/Gray1"
+                    android:fontFamily="@font/pretendard_medium"
+                    android:layout_marginTop="30dp"/>
+
+                <TextView
+                    android:id="@+id/tv_choice_d"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/pretendard_medium"
+                    android:text="D. 저는 당신의 의견을 신뢰합니다. "
+                    android:textColor="@color/Gray1"
+                    android:textSize="18sp"
+                    android:layout_marginTop="30dp"/>
+
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_marginTop="80dp"
+                android:id="@+id/ll_commentary"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintTop_toBottomOf="@id/ll_choices"
+                app:layout_constraintStart_toStartOf="parent"
+                android:paddingHorizontal="16dp"
+                android:orientation="vertical"
+                android:paddingBottom="120dp"
+                android:gravity="start"
+                android:visibility="gone">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textSize="18sp"
+                    android:textColor="@color/Primary_Green_2"
+                    android:text="정답입니다."
+                    android:fontFamily="@font/pretendard_medium"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="해설"
+                    android:layout_marginStart="5dp"
+                    android:textColor="@color/Gray3"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:id="@+id/tv_explanation"
+                    android:layout_marginTop="10dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="'회의적이다'는 어떤 주장이나 의견에 대해 의심을 가지고 확신하지 못하는 상태를 의미합니다. 따라서 '신뢰할 수 없다'는 표현과 의미가 가장 유사합니다. B. '동의하지 않는다'도 어느 정도 비슷하지만, 회의적인 태도는 반드시 반대를 의미하는 것은 아니므로 C가 더 적절한 선택입니다."/>
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <ImageButton
+        android:layout_marginBottom="30dp"
+        android:id="@+id/ibtn_quiz_next"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/btn_normal"
+        android:scaleType="centerCrop"
+        android:backgroundTint="@color/transparent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:nestedScrollingEnabled="true"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="다음 단어 보기"
+        android:fontFamily="@font/pretendard_semibold"
+        android:textSize="15sp"
+        android:textColor="@color/white"
+        android:paddingBottom="10dp"
+        app:layout_constraintTop_toTopOf="@id/ibtn_quiz_next"
+        app:layout_constraintBottom_toBottomOf="@id/ibtn_quiz_next"
+        app:layout_constraintStart_toStartOf="@id/ibtn_quiz_next"
+        app:layout_constraintEnd_toEndOf="@id/ibtn_quiz_next"
+        android:nestedScrollingEnabled="true"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

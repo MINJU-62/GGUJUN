@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/txt_result_sen"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/pretendard_bold"
+        android:textColor="@color/black"
+        android:textSize="25sp"
+        android:gravity="center"
+        android:text="결과를 불러오고 있습니다.."
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/ll_robot_result"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_marginHorizontal="16dp"
+        app:layout_constraintTop_toBottomOf="@id/txt_result_sen"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="30dp">
+
+        <com.google.android.material.card.MaterialCardView
+            android:backgroundTint="@color/white"
+            android:id="@+id/cv_robot_sum"
+            app:strokeColor="@color/Primary_Green_2"
+            app:cardCornerRadius="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="10dp">
+
+            <androidx.core.widget.NestedScrollView
+                android:layout_width="match_parent"
+                android:layout_height="240dp"
+                android:fillViewport="true">
+
+                <TextView
+                    android:id="@+id/tv_ai_feedback"
+                    android:layout_width="match_parent"
+                    android:layout_height="240dp"
+                    android:fontFamily="@font/pretendard_medium"
+                    android:textColor="@color/Gray1"
+                    android:textSize="15sp"
+                    android:backgroundTint="@color/transparent"
+                    android:gravity="top"
+                    android:padding="10dp"/>
+            </androidx.core.widget.NestedScrollView>
+
+        </com.google.android.material.card.MaterialCardView>
+
+
+        <LinearLayout
+            android:id="@+id/missionContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_marginTop="20dp">
+
+            <!-- 예시 미션 항목 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="15dp"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@drawable/ic_mission_unchecked"
+                    android:contentDescription="uncheck" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="로딩 중..."
+                    android:textSize="16sp"
+                    android:layout_marginStart="10dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+    <ImageButton
+        android:id="@+id/ibtn_main_back"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="30dp"
+        android:backgroundTint="@color/transparent"
+        android:contentDescription="메인으로 이동 버튼"
+        android:scaleType="centerCrop"
+        android:src="@drawable/btn_white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintVertical_bias="0.512" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="메인화면으로 이동하기"
+        android:fontFamily="@font/pretendard_semibold"
+        android:textSize="15sp"
+        android:textColor="@color/black"
+        android:paddingBottom="10dp"
+        app:layout_constraintTop_toTopOf="@id/ibtn_main_back"
+        app:layout_constraintBottom_toBottomOf="@id/ibtn_main_back"
+        app:layout_constraintStart_toStartOf="@id/ibtn_main_back"
+        app:layout_constraintEnd_toEndOf="@id/ibtn_main_back"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

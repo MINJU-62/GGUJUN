@@ -1,0 +1,142 @@
+<resources>
+    <string name="app_name">GGUJUN</string>
+    <string name="app_name_kr">꾸준</string>
+
+    <!--Bottom Navigation-->
+    <string name="bottom_home">홈</string>
+    <string name="bottom_study">학습</string>
+    <string name="bottom_diary">일기</string>
+    <string name="bottom_community">커뮤니티</string>
+    <string name="bottom_my">마이페이지</string>
+
+    <!--Login-->
+    <string name="login_colon">:</string>
+    <string name="login_title">느려도 괜찮아</string>
+    <string name="login_email_hint">아이디를 입력해주세요</string>
+    <string name="login_password_hint">비밀번호를 입력해주세요</string>
+    <string name="login_signup">회원가입</string>
+    <string name="login_login">로그인</string>
+    <string name="login_social_login">소셜 로그인</string>
+
+    <!--Sign Up-->
+    <string name="signup_name">이름</string>
+    <string name="signup_name_hint">홍길동</string>
+    <string name="signup_id">아이디</string>
+    <string name="signup_id_hint">4~20 길이의 영어, 숫자만 사용 가능</string>
+    <string name="signup_password">비밀번호</string>
+    <string name="signup_password_confirm">비밀번호 확인</string>
+    <string name="signup_password_hint">특수문자는 $, !, %, *, #, ?, &amp; 중에서 사용 가능</string>
+    <string name="sighup_password_confirm_hint">비밀번호를 한번더 입력해주세요.</string>
+    <string name="signup_password_rule">8자 이상의 영문, 숫자, 특수문자 조합</string>
+    <string name="signup_password_error">비밀번호가 일치하지 않음</string>
+    <string name="signup_nickname">닉네임</string>
+    <string name="signup_nickname_hint">달팽이</string>
+    <string name="signup_birth">생년월일</string>
+    <string name="signup_birth_hint">2000.01.01</string>
+    <string name="signup_next">다음</string>
+    <string name="signup_complete">완료</string>
+
+    <!--Home-->
+    <string name="home_name1">---</string>
+    <string name="home_name2">님,</string>
+    <string name="home_name3">오늘도 열심히 달려보아요!</string>
+    <string name="home_study_title">초록달팽이의 기능을 경험해보세요</string>
+    <string name="home_study_word">단어 학습하기</string>
+    <string name="home_study_sentence">문장 학습하기</string>
+    <string name="home_study_talk">AI 대화 코칭\n받아보기</string>
+    <string name="home_study_check">자가진단\n체크리스트</string>
+    <string name="home_study_review">틀린 단어\n복습하기</string>
+    <string name="home_calendar_title">꾸준을 달력으로 확인해봐요</string>
+
+    <!--Diagnosis-->
+    <string name="diagnosis_age">피검사자의 연령을 선택해주세요.</string>
+    <string name="diagnosis_warning">총 00문항으로 이루어져 있으며,\n검사하는 도중에는 그만둘 수 없습니다.</string>
+    <string name="diagnosis_child">피검사자의 연령을 선택해주세요.</string>
+    <string name="diagnosis_adult">피검사자의 연령을 선택해주세요.</string>
+    <string name="diagnosis_sub_title">행동 중 일치하는 것이 있으면 “예”, 그렇지 않으면 “아니오"를 선택하세요</string>
+    <string name="diagnosis_yes">예</string>
+    <string name="diagnosis_no">아니오</string>
+    <string name="diagnosis_pre">이전</string>
+    <string name="diagnosis_next">다음</string>
+    <string name="diagnosis_result_title">결과</string>
+    <string name="diagnosis_time">진단 결과: %1$s</string>
+    <string name="diagnosis_result">총 %d점이에요</string>
+    <string name="diagnosis_user_score">5점</string>
+    <string name="diagnosis_mean_score">10점</string>
+    <string name="diagnosis_goto_home">메인화면으로 이동하기</string>
+    <string name="diagnosis_formal_inspection">정식 검사 받아보기</string>
+    <string name="diagnosis_inspection_explain">초록달팽이의 자가진단은 간편하게 활용할 수 있는 검사 도구이며, 더욱 정확한 결과를 위해 전문 기관에서 제공하는 공식 검사를 함께 받아보시길 권장합니다.</string>
+
+    <!--Study-->
+    <string name="study_title_word">단어</string>
+    <string name="study_title_sen">문장</string>
+    <string name="study_title_chat">대화</string>
+    <string name="study_word_title_not">아직 학습이\n진행되지 않았어요</string>
+    <string name="study_word_title_ing_1">오늘</string>
+    <string name="study_word_title_ing_2">개 공부했어요</string>
+    <string name="study_word_title_complete">오늘 공부를 완료했어요</string>
+    <string name="study_word_title_done">고생하셨어요!</string>
+    <string name="study_word_today_goal_title">오늘의 학습 목표</string>
+    <string name="study_word_today_goal">%d/10점</string>
+    <string name="study_word_today_goal_left">목표까지 %1$d점 남았어요!</string>
+    <string name="study_word_goto">학습하러 가기</string>
+    <string name="study_word_goto_quiz">틀린 문제 풀기</string>
+    <string name="study_word_next">다음 단어 보기</string>
+    <string name="study_word_pre">이전 단어 보기</string>
+    <string name="study_word_question_title">다음 예문과 의미가 같은 것을 고르세요.</string>
+    <string name="study_sentence_title">긴 글을 읽고\n요약하는 연습을 해봐요</string>
+    <string name="study_chat_choice">원하는 상황을 선택하세요</string>
+
+    <!--MyPage-->
+    <string name="my_user_name">---</string>
+    <string name="my_user_membership_premium">프리미엄 구독 회원</string>
+    <string name="my_user_membership_free">무료 요금제 회원</string>
+    <string name="my_sub">구독제 결제하기</string>
+    <string name="my_diagnosis">자가진단 내역보기</string>
+    <string name="my_program">지원 프로그램 안내</string>
+    <string name="my_logout">로그아웃</string>
+    <string name="my_withdraw">회원 탈퇴</string>
+    <string name="my_logout_content">로그아웃 하시겠습니까?</string>
+    <string name="my_logout_cancel">취소</string>
+    <string name="my_logout_confirm">확인</string>
+    <string name="my_withdraw_content_main">정말 탈퇴하시겠습니까?</string>
+    <string name="my_withdraw_content_sub">탈퇴 하실 경우, 회원님의 모든 정보가 사라집니다.</string>
+    <string name="my_membership_premium_eng">꾸준 정기 구독제</string>
+    <string name="my_membership_premium_price">₩ 14,900</string>
+    <string name="my_pay_title">결제</string>
+    <string name="my_pay_membership_title">주문 상품</string>
+    <string name="my_pay_price_title">결제 금액</string>
+    <string name="my_pay_product_price">14,900원</string>
+    <string name="my_pay_sale_price">0원</string>
+    <string name="my_pay_total_price">14,900원</string>
+    <string name="my_pay_price_product">상품 금액</string>
+    <string name="my_pay_price_sale">할인</string>
+    <string name="my_pay_price_total">총 결제 금액</string>
+    <string name="my_payment_method_title">결제 수단</string>
+    <string name="my_pay_kakao">카카오페이</string>
+    <string name="my_pay_continue">결제하기</string>
+    <string name="study_chat_scenario_1">손님 대응하기</string>
+    <string name="study_chat_scenario_2">장소 설명하기</string>
+    <string name="study_chat_scenario_add">추후 개발 예정입니다</string>
+    <string name="study_chat_scenario_1_ex">커피숍 알바생이 되어 손님의 주문을 받아보세요.</string>
+    <string name="study_chat_scenario_2_ex">길을 물어본 사람에게 정확한 위치를 설명하세요.</string>
+    <string name="desc_scenario_1">시나리오 1 선택 버튼</string>
+    <string name="desc_scenario_2">시나리오 2 선택 버튼</string>
+    <string name="desc_scenario_add">시나리오 추가 버튼</string>
+    <string name="desc_chat_view">대화 코칭 시 텍스트를 보여주는 화면</string>
+    <string name="desc_send_btn">전송 버튼</string>
+    <string name="desc_map_image">시나리오 2 지도 사진</string>
+    <string name="study_chat_goto">대화하러 가기</string>
+
+    <!--Calendar -->
+    <string-array name="custom_weekdays">
+        <item>월</item>
+        <item>화</item>
+        <item>수</item>
+        <item>목</item>
+        <item>금</item>
+        <item>토</item>
+        <item>일</item>
+    </string-array>
+
+</resources>

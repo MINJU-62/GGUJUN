@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white">
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cv_dictionary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="@id/cv_ex_sentence"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="16dp"
+        app:cardCornerRadius="10dp"
+        android:layout_marginTop="80dp"
+        android:backgroundTint="@color/Primary_Green_2">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_marginTop="20dp"
+                android:id="@+id/tv_dict"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="국어사전"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="14sp"
+                android:textColor="@color/white"/>
+
+            <TextView
+                android:id="@+id/tv_dict_content"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:fontFamily="@font/pretendard_regular"
+                android:textSize="11sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="5dp"
+                android:paddingBottom="5dp"/>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cv_ex_sentence"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="@id/cv_word"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="16dp"
+        app:cardCornerRadius="10dp"
+        android:layout_marginTop="100dp"
+        android:backgroundTint="@color/Primary_Green_1">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tv_ex"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="예문"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="14sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="20dp"/>
+
+            <TextView
+                android:id="@+id/tv_ex_sentence"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AI가 제공하는 해당 단어의 예문"
+                android:fontFamily="@font/pretendard_regular"
+                android:textSize="11sp"
+                android:textColor="@color/white"
+                android:layout_marginTop="5dp"
+                android:paddingBottom="5dp"/>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_marginTop="30dp"
+        android:id="@+id/cv_word"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="16dp"
+        app:cardCornerRadius="10dp"
+        android:backgroundTint="@color/white">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tv_word"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="회의적"
+                android:fontFamily="@font/pretendard_bold"
+                android:textSize="24sp"
+                android:textColor="@color/Gray1"/>
+
+            <TextView
+                android:id="@+id/tv_word_definition"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="AI가 추천하는 쉬운 뜻"
+                android:fontFamily="@font/pretendard_regular"
+                android:textSize="11sp"
+                android:textColor="@color/Gray2"
+                android:layout_marginTop="5dp"/>
+
+            <ImageButton
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_arrow_down"
+                android:background="@color/transparent"
+                android:layout_marginTop="20dp"/>
+
+        </LinearLayout>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <ImageButton
+        android:layout_marginTop="20dp"
+        android:id="@+id/ibtn_word_back"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:src="@drawable/btn_white"
+        android:scaleType="centerCrop"
+        android:backgroundTint="@color/transparent"
+        app:layout_constraintBottom_toTopOf="@id/ibtn_word_next"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="이전 단어 보기"
+        android:fontFamily="@font/pretendard_semibold"
+        android:textSize="15sp"
+        android:textColor="@color/Gray1"
+        android:paddingBottom="10dp"
+        app:layout_constraintTop_toTopOf="@id/ibtn_word_back"
+        app:layout_constraintBottom_toBottomOf="@id/ibtn_word_back"
+        app:layout_constraintStart_toStartOf="@id/ibtn_word_back"
+        app:layout_constraintEnd_toEndOf="@id/ibtn_word_back"/>
+
+    <ImageButton
+        android:layout_marginBottom="30dp"
+        android:id="@+id/ibtn_word_next"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/btn_normal"
+        android:scaleType="centerCrop"
+        android:backgroundTint="@color/transparent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="다음 단어 보기"
+        android:fontFamily="@font/pretendard_semibold"
+        android:textSize="15sp"
+        android:textColor="@color/white"
+        android:paddingBottom="10dp"
+        app:layout_constraintTop_toTopOf="@id/ibtn_word_next"
+        app:layout_constraintBottom_toBottomOf="@id/ibtn_word_next"
+        app:layout_constraintStart_toStartOf="@id/ibtn_word_next"
+        app:layout_constraintEnd_toEndOf="@id/ibtn_word_next"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
